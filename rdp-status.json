@@ -1,58 +1,64 @@
 {
   "active": true,
-  "hostname": "ninofake108-1",
+  "hostname": "ninofake108-3",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
-    "ram_gb": 16.0,
     "cpu_threads": 4,
-    "disk_free_gb": 78.5
+    "disk_free_gb": 75.6,
+    "ram_gb": 16.0
   },
   "rdp_port": 3389,
-  "rdp_user": "Admin",
+  "rdp_user": "Ninofake18",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-04T12:54:11Z",
-  "expires_at": "2026-12-04T18:36:11Z",
+  "started_at": "2026-12-04T14:24:58Z",
+  "expires_at": "2026-12-04T20:06:58Z",
   "duration_menit": 342,
-  "run_id": "47338396750",
+  "run_id": "47353548115",
   "run_attempt": "1",
-  "run_number": "1",
-  "run_url": "https://github.com/tigufhgjvjcyn-cmyk/Note/actions/runs/47338396750",
+  "run_number": "3",
+  "run_url": "https://github.com/tigufhgjvjcyn-cmyk/Note/actions/runs/47353548115",
   "mode": "bersih+win10",
   "runtimes": {
+    "directx9": "ok",
     "net35": "dilewati (mode cepat)",
     "vc2008x64": "dilewati (mode cepat)",
-    "directx9": "ok",
-    "vc2022x64": "sudah ada",
+    "vc2022x86": "sudah ada",
     "vc2005x64": "dilewati (mode cepat)",
-    "vc2022x86": "sudah ada"
+    "vc2022x64": "sudah ada"
+  },
+  "persist": {
+    "files": 5,
+    "profile": "C:\\Users\\Ninofake18",
+    "source": "xyrdp-state.7z.enc",
+    "restored": true
   },
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 78.1,
-    "after_gb": 115.27,
-    "gained_gb": 37.17,
+    "before_gb": 75.2,
+    "after_gb": 112.76,
+    "gained_gb": 37.56,
     "removed_targets": 32,
     "drives": [
       {
         "letter": "C",
-        "used_gb": 140.18,
-        "free_gb": 115.27,
+        "free_gb": 112.76,
+        "used_gb": 142.69,
         "size_gb": 255.45
       },
       {
         "letter": "D",
-        "used_gb": 3.01,
-        "free_gb": 146.98,
-        "size_gb": 150.0
+        "free_gb": 219.84,
+        "used_gb": 0.14,
+        "size_gb": 219.98
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-04T13:03:37.8184485Z"
+    "updated_at": "2026-12-04T14:31:29.2812259Z"
   },
   "fps_boost": {
     "status": "ok",
@@ -68,9 +74,9 @@
     ],
     "skipped": [],
     "applied_count": 8,
-    "elapsed_sec": 1.4,
+    "elapsed_sec": 1.3,
     "note": "Tweak rendering RDP & scheduler OS. Tidak menaikkan FPS game 3D tanpa GPU fisik; Mesa3D/WARP tetap dipakai.",
-    "updated_at": "2026-12-04T13:03:39.6291871Z"
+    "updated_at": "2026-12-04T14:31:30.9169373Z"
   },
   "win10": {
     "look": "ok",
@@ -82,17 +88,17 @@
   },
   "media": {
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "microphone": "rdp_capture_enabled",
-    "audio_output": "rdp_playback_enabled",
-    "wallpaper": "xyverse_configured_for_user_logon"
+    "audio_output": "rdp_playback_enabled"
   },
   "grafis": {
-    "mesa": "26.3.1",
+    "adapters": "Microsoft Hyper-V Video",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
+    "vulkan": "lavapipe 1.3 (CPU)",
     "mode": "software",
     "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "vulkan": "lavapipe 1.3 (CPU)",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
-    "adapters": "Microsoft Hyper-V Video"
+    "mesa": "26.3.1"
   },
   "native_core": {
     "csharp_mac_launcher": "ok",
@@ -134,21 +140,21 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "akses": {
-    "mode": "tailscale",
+    "tailscale": {
+      "hostname": "Ninofake108",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "ip": "100.105.198.97",
+      "status": "ok",
+      "magicdns": "ninofake108-1.tail5f6e9e.ts.net."
+    },
     "tunnel": {
       "status": "ok",
-      "address": "100.72.204.93:3389",
+      "host": "100.105.198.97",
+      "address": "100.105.198.97:3389",
       "outside": "tailscale",
-      "port": 3389,
       "selftest": "ok",
-      "host": "100.72.204.93"
+      "port": 3389
     },
-    "tailscale": {
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "magicdns": "ninofake108.tail5f6e9e.ts.net.",
-      "status": "ok",
-      "hostname": "Ninofake108",
-      "ip": "100.72.204.93"
-    }
+    "mode": "tailscale"
   }
 }
